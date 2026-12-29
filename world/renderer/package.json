@@ -8,13 +8,13 @@
     "coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "5.0.5",
+    "@vitest/coverage-v8": "5.1.2",
     "esbuild": "0.28.2",
-    "jsdom": "31.0.0",
-    "vitest": "5.0.5"
+    "jsdom": "31.3.0",
+    "vitest": "5.1.2"
   },
   "clawbloxRenderer": {
     "apiVersion": 1,
